@@ -1,0 +1,8 @@
+{
+  "name": "MozLingo",
+  "description": "SaaS de tradução digital especializada em línguas moçambicanas com suporte a OCR e chat em tempo real.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
